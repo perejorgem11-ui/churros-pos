@@ -1,6 +1,6 @@
 /* Guarda la app en la tablet para que abra al instante, aunque no haya internet.
    IMPORTANTE: cada vez que cambies index.html, sube también este archivo con VERSION nueva (ej. churros-1.0.1). */
-const VERSION = 'churros-1.0.0';
+const VERSION = 'churros-1.0.1';
 const FUENTES = 'churros-fuentes';
 const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png', 'apple-touch-icon.png', 'favicon-32.png'];
 
