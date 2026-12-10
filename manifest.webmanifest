@@ -1,17 +1,32 @@
 {
-  "name": "Churros Rellenos · Punto de venta",
-  "short_name": "Churros POS",
-  "description": "Ventas, inventario, gastos y cortes de turno de Churros Rellenos",
+  "name": "Churrería La Tradición · Punto de venta",
+  "short_name": "La Tradición",
+  "description": "Ventas, inventario, gastos y cortes de turno de Churrería La Tradición",
   "lang": "es-MX",
   "start_url": "./#caja",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#3a1d12",
-  "theme_color": "#3a1d12",
+  "background_color": "#24408E",
+  "theme_color": "#24408E",
   "icons": [
-    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
